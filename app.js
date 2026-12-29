@@ -49,10 +49,12 @@ function navigation(next){
   scrollTo(0,0);
 }
 document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>navigation(b.dataset.page));
+let validation;
 function setup(){
+  validation=null;
   $('team').replaceChildren(...[...new Set(rows.map(r=>r.team))].map(x=>new Option(x,x)));
   $('dataset').innerText=dataset+' ↓';$('count').innerText=plays.length;
-  $('team').onchange=()=>{q.team=$('team').value;page=0;render();library()};
+  $('team').onchange=()=>{validation=null;q.team=$('team').value;page=0;render();library()};
   $('team').value=q.team;render();
 }
 function segment(el,items,field){
@@ -96,9 +98,21 @@ function render(){
   $('support').innerHTML='<b class="accent">'+p.support+' of '+p.total+'</b> '+q.objective+' matches in range · '+(p.support<4?'Too few examples':'Weighted AI estimate');
   $('examples').innerHTML=table(p.near,true);
   $('save').disabled=p.support<4;
+  if(!validation)validation=evaluate(pool());
+  const t=validation;
+  $('benchmark').textContent=t.calls?
+    'Holdout test · '+t.calls+' calls in '+t.n+' setups · '+t.hits+' correct vs '+t.base+' for the simple baseline. '+(t.base>=t.hits?'No improvement over baseline. Review the examples before relying on this call.':'Retrospective results only.'):'No eligible holdout calls for this opponent.';
+  $('sweep').replaceChildren(...[-3000,-1500,0,1500,3000].map(g=>{
+    const alt=predict(rows,{...q,gold:g}),btn=document.createElement('button');
+    btn.setAttribute('aria-pressed',g===q.gold);
+    btn.innerHTML='<span>'+gold(g)+'</span><strong style="color:'+(colors[alt.leader]||'var(--muted)')+'">'+
+      (alt.leader===-2?'Too few':alt.leader===-1?'Split':actions[alt.leader]+' '+alt.percentages[alt.leader]+'%')+'</strong>';
+    btn.onclick=()=>{q.gold=g;render()};
+    return btn;
+  }));
 }
 $('model').onclick=()=>{
- const p=current,t=evaluate(pool());
+ const t=validation;
  show('<h2>How the forecast works</h2><p>Local k-nearest neighbors compares the same opponent and objective. A 2,000 gold gap or four minutes adds one distance point. A different side adds 0.8. Lower is closer.</p><p>We keep one setup per game, up to 12 plus ties within distance 2.5. Each gets weight 1 / (1 + distance), plus one prior vote per response. The bars show weighted shares, not guaranteed outcomes.</p><p>Below four games the model abstains. A lead under eight percentage points produces a split call. Coaching tips come from a fixed playbook.</p><h3>Holdout check</h3><p>'+t.calls+' calls on '+t.n+' observations (last 120 at most). The entire match is excluded for each test. '+(t.calls?'Model correct on '+t.hits+' of '+t.calls+' vs. '+t.base+' for the most frequent response to that objective.':'No calls to score.')+' This is a retrospective check on '+dataset.toLowerCase()+', not a prospective accuracy claim.</p>');
 };
 function library(){

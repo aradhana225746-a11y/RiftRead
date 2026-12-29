@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RiftRead · Macro scouting</title><style>@@STYLE</style></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>RiftRead · Macro scouting</title><style>@@STYLE</style></head>
 <body><header><div class="wrap head"><div class="brand"><svg width="35" height="32" viewBox="0 0 36 32" fill="currentColor"><path d="M0 29L10 3H34L29 16L20 19L27 29H17L10 16L23 12L24 10H15L8 29Z"/></svg>RIFT<span>READ</span></div>
 <nav aria-label="Workspace"><button data-page="report" class="active">Scouting</button><button data-page="library">Match library</button><button data-page="book">Playbook <span id="count">0</span></button></nav>
 <button id="upload" class="solid"><i data-icon="upload"></i> Import CSV</button></div></header>
@@ -14,7 +14,8 @@
 </div>
 <div class="grid"><article class="panel forecast"><div class="row"><h2><i data-icon="pulse"></i>Opponent response</h2><button class="muted" id="model">Model details <i data-icon="info"></i></button></div><div id="bars"></div><div id="support"></div></article>
 <article class="panel call"><div class="row"><h2><i data-icon="aim"></i>Coach’s call</h2><button id="save" class="muted"><i data-icon="save"></i> Save play</button></div><div aria-live="polite" id="advice"></div></article></div>
-<article class="panel evidence"><div class="row"><h2>Comparable matches</h2><button class="muted" data-page="library">Full library ↗</button></div><div id="examples"></div></article>
+<article class="panel evidence"><div class="row"><h2>Gold sensitivity</h2><span class="muted">Change only the opponent’s gold lead</span></div><div id="sweep"></div><div id="benchmark"></div></article>
+<article class="panel evidence"><div class="row"><h2>Comparable matches</h2><button class="muted" data-page="library">Full library →</button></div><div id="examples"></div></article>
 </section>
 <section id="library" hidden><h1>Match library</h1><article class="panel"><div class="row"><input type="search" placeholder="Search match ID or response" aria-label="Search matches" id="search"><select id="filter" aria-label="Objective filter"><option>All objectives</option><option>Dragon</option><option>Herald</option><option>Baron</option></select></div><p id="results"></p><div id="history"></div><div class="row"><button id="prev">← Previous</button><span id="page"></span><button id="more">Next →</button></div></article></section>
 <section id="book" hidden><div class="row"><h1>Playbook</h1><button id="notes" class="outline">Export plays</button></div><div id="plays"></div></section>
