@@ -1,0 +1,38 @@
+✔ one game cannot masquerade as a dozen (1.732243ms)
+✔ abstain when the evidence is thin, remote or evenly split (8.007629ms)
+✔ match ties on boundary retain equal neighbors (1.019478ms)
+✔ exclude other teams and objectives (0.15914ms)
+✔ gold and side can change the call (0.280163ms)
+✔ CSV rejects invalid or repeated observations (2.031384ms)
+✖ every gold scenario sums to 100 after rounding (4.346086ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 83.67126
+
+✖ failing tests:
+
+test at tests/engine.test.js:74:1
+✖ every gold scenario sums to 100 after rounding (4.346086ms)
+  AssertionError [ERR_ASSERTION]: gold=-4000
+  
+  99 !== 100
+  
+      at TestContext.<anonymous> (/workspace/RiftRead/tests/engine.test.js:78:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 99,
+    expected: 100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
