@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RiftRead · Macro scouting</title><style>@@STYLE</style></head>
+<body><header><div class="wrap head"><div class="brand"><svg width="35" height="32" viewBox="0 0 36 32" fill="currentColor"><path d="M0 29L10 3H34L29 16L20 19L27 29H17L10 16L23 12L24 10H15L8 29Z"/></svg>RIFT<span>READ</span></div>
+<nav aria-label="Workspace"><button data-page="report" class="active">Scouting</button><button data-page="library">Match library</button><button data-page="book">Playbook <span id="count">0</span></button></nav>
+<button id="upload" class="solid"><i data-icon="upload"></i> Import CSV</button></div></header>
+<main class="wrap">
+<div class="toolbar"><div class="teams"><label for="team">Opponent</label><select id="team"></select></div><div class="tools"><button id="dataset" class="small"></button><button class="outline" id="export"><i data-icon="download"></i> Export report</button></div></div>
+<section id="report"><div class="hero">@@SCENE<div class="intro"><div class="eyebrow"><span class="live"></span> League of Legends &nbsp; / &nbsp; Macro scouting</div><h1 id="headline"></h1><div id="subtitle"></div></div><div class="plate">FIG. 01 &nbsp; / &nbsp; THE RIFT</div></div>
+<div class="config panel">
+<div><label>Objective</label><div id="objectives" class="seg"></div></div>
+<div><label>Opponent side</label><div id="sides" class="seg"></div></div>
+<div><label for="minute">Game minute</label><div class="num"><button id="minus" aria-label="Earlier minute">−</button><input type="number" min="1" max="90" id="minute" aria-label="Game minute"><button id="plus" aria-label="Later minute">+</button></div></div>
+<div><label for="gold">Opponent gold <b id="delta"></b></label><input type="range" id="gold" min="-5000" max="5000" step="500"><div class="ends"><span>−5k</span><span>Even</span><span>+5k</span></div></div>
+</div>
+<div class="grid"><article class="panel forecast"><div class="row"><h2><i data-icon="pulse"></i>Opponent response</h2><button class="muted" id="model">Model details <i data-icon="info"></i></button></div><div id="bars"></div><div id="support"></div></article>
+<article class="panel call"><div class="row"><h2><i data-icon="aim"></i>Coach’s call</h2><button id="save" class="muted"><i data-icon="save"></i> Save play</button></div><div aria-live="polite" id="advice"></div></article></div>
+<article class="panel evidence"><div class="row"><h2>Comparable matches</h2><button class="muted" data-page="library">Full library ↗</button></div><div id="examples"></div></article>
+</section>
+<section id="library" hidden><h1>Match library</h1><article class="panel"><div class="row"><input type="search" placeholder="Search match ID or response" aria-label="Search matches" id="search"><select id="filter" aria-label="Objective filter"><option>All objectives</option><option>Dragon</option><option>Herald</option><option>Baron</option></select></div><p id="results"></p><div id="history"></div><div class="row"><button id="prev">← Previous</button><span id="page"></span><button id="more">Next →</button></div></article></section>
+<section id="book" hidden><div class="row"><h1>Playbook</h1><button id="notes" class="outline">Export plays</button></div><div id="plays"></div></section>
+<footer>RIFTREAD &nbsp; / &nbsp; PRE-MATCH ANALYSIS <span>Independent project · Not affiliated with Riot Games</span></footer>
+</main>
+<dialog id="modal"><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>const demo=`@@DATA`;
+@@ENGINE
+@@APP</script></body></html>

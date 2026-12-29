@@ -1,0 +1,433 @@
+team,match,minute,objective,side,gold,response
+Ironclad,IR-01,13,Dragon,Red,0,Contest
+Ironclad,IR-01,17,Herald,Red,-1000,Contest
+Ironclad,IR-01,28,Baron,Red,0,Contest
+Ironclad,IR-02,15,Dragon,Blue,4000,Contest
+Ironclad,IR-02,16,Herald,Blue,4500,Contest
+Ironclad,IR-02,25,Baron,Blue,3500,Contest
+Ironclad,IR-03,14,Dragon,Red,3000,Contest
+Ironclad,IR-03,18,Herald,Red,2000,Contest
+Ironclad,IR-03,28,Baron,Red,3000,Contest
+Ironclad,IR-04,14,Dragon,Blue,-3000,Trade
+Ironclad,IR-04,16,Herald,Blue,-3000,Yield
+Ironclad,IR-04,26,Baron,Blue,-2000,Yield
+Ironclad,IR-05,12,Dragon,Blue,-2000,Contest
+Ironclad,IR-05,19,Herald,Blue,-1000,Contest
+Ironclad,IR-05,26,Baron,Blue,-1000,Yield
+Ironclad,IR-06,14,Dragon,Blue,2000,Contest
+Ironclad,IR-06,16,Herald,Blue,1000,Contest
+Ironclad,IR-06,26,Baron,Blue,2000,Contest
+Ironclad,IR-07,15,Dragon,Blue,500,Contest
+Ironclad,IR-07,16,Herald,Blue,500,Yield
+Ironclad,IR-07,25,Baron,Blue,500,Contest
+Ironclad,IR-08,15,Dragon,Blue,-1500,Contest
+Ironclad,IR-08,16,Herald,Blue,-1500,Yield
+Ironclad,IR-08,27,Baron,Blue,-2500,Contest
+Ironclad,IR-09,14,Dragon,Blue,0,Contest
+Ironclad,IR-09,18,Herald,Blue,1000,Contest
+Ironclad,IR-09,28,Baron,Blue,1000,Trade
+Ironclad,IR-10,15,Dragon,Blue,1500,Contest
+Ironclad,IR-10,16,Herald,Blue,500,Trade
+Ironclad,IR-10,26,Baron,Blue,500,Contest
+Ironclad,IR-11,15,Dragon,Red,-500,Contest
+Ironclad,IR-11,19,Herald,Red,-500,Contest
+Ironclad,IR-11,28,Baron,Red,-500,Contest
+Ironclad,IR-12,13,Dragon,Red,0,Trade
+Ironclad,IR-12,19,Herald,Red,0,Contest
+Ironclad,IR-12,26,Baron,Red,0,Contest
+Ironclad,IR-13,15,Dragon,Blue,3000,Contest
+Ironclad,IR-13,18,Herald,Blue,3000,Contest
+Ironclad,IR-13,25,Baron,Blue,4000,Contest
+Ironclad,IR-14,12,Dragon,Blue,-1500,Trade
+Ironclad,IR-14,16,Herald,Blue,-2500,Contest
+Ironclad,IR-14,27,Baron,Blue,-2500,Yield
+Ironclad,IR-15,13,Dragon,Red,-500,Contest
+Ironclad,IR-15,16,Herald,Red,-1500,Yield
+Ironclad,IR-15,27,Baron,Red,-1500,Trade
+Ironclad,IR-16,15,Dragon,Red,-3000,Contest
+Ironclad,IR-16,19,Herald,Red,-2000,Trade
+Ironclad,IR-16,25,Baron,Red,-2000,Trade
+Ironclad,IR-17,12,Dragon,Blue,-2000,Trade
+Ironclad,IR-17,19,Herald,Blue,-3000,Contest
+Ironclad,IR-17,28,Baron,Blue,-3000,Trade
+Ironclad,IR-18,13,Dragon,Red,500,Contest
+Ironclad,IR-18,18,Herald,Red,500,Yield
+Ironclad,IR-18,28,Baron,Red,500,Contest
+Ironclad,IR-19,13,Dragon,Blue,2500,Contest
+Ironclad,IR-19,17,Herald,Blue,2500,Trade
+Ironclad,IR-19,28,Baron,Blue,2500,Contest
+Ironclad,IR-20,15,Dragon,Blue,0,Contest
+Ironclad,IR-20,17,Herald,Blue,-1000,Trade
+Ironclad,IR-20,27,Baron,Blue,-2000,Contest
+Ironclad,IR-21,15,Dragon,Blue,3000,Contest
+Ironclad,IR-21,18,Herald,Blue,2000,Yield
+Ironclad,IR-21,27,Baron,Blue,2000,Contest
+Ironclad,IR-22,14,Dragon,Red,-1000,Contest
+Ironclad,IR-22,18,Herald,Red,-2000,Yield
+Ironclad,IR-22,28,Baron,Red,-2000,Yield
+Ironclad,IR-23,13,Dragon,Blue,-4000,Yield
+Ironclad,IR-23,18,Herald,Blue,-4000,Yield
+Ironclad,IR-23,27,Baron,Blue,-4000,Trade
+Ironclad,IR-24,14,Dragon,Blue,500,Contest
+Ironclad,IR-24,17,Herald,Blue,1500,Contest
+Ironclad,IR-24,27,Baron,Blue,500,Contest
+Ironclad,IR-25,14,Dragon,Blue,-2000,Contest
+Ironclad,IR-25,18,Herald,Blue,-3000,Trade
+Ironclad,IR-25,26,Baron,Blue,-2000,Yield
+Ironclad,IR-26,14,Dragon,Blue,-4000,Contest
+Ironclad,IR-26,18,Herald,Blue,-4000,Trade
+Ironclad,IR-26,26,Baron,Blue,-4500,Trade
+Ironclad,IR-27,15,Dragon,Red,500,Contest
+Ironclad,IR-27,18,Herald,Red,1500,Contest
+Ironclad,IR-27,28,Baron,Red,1500,Contest
+Ironclad,IR-28,14,Dragon,Red,4000,Contest
+Ironclad,IR-28,16,Herald,Red,4000,Contest
+Ironclad,IR-28,28,Baron,Red,4500,Yield
+Ironclad,IR-29,12,Dragon,Red,-2500,Trade
+Ironclad,IR-29,19,Herald,Red,-2500,Contest
+Ironclad,IR-29,25,Baron,Red,-3500,Trade
+Ironclad,IR-30,15,Dragon,Blue,0,Trade
+Ironclad,IR-30,19,Herald,Blue,1000,Trade
+Ironclad,IR-30,25,Baron,Blue,1000,Yield
+Ironclad,IR-31,12,Dragon,Red,-2000,Yield
+Ironclad,IR-31,16,Herald,Red,-2000,Yield
+Ironclad,IR-31,28,Baron,Red,-2000,Contest
+Ironclad,IR-32,12,Dragon,Red,-2000,Contest
+Ironclad,IR-32,19,Herald,Red,-3000,Contest
+Ironclad,IR-32,25,Baron,Red,-4000,Yield
+Ironclad,IR-33,13,Dragon,Blue,-3000,Trade
+Ironclad,IR-33,19,Herald,Blue,-3000,Trade
+Ironclad,IR-33,26,Baron,Blue,-2000,Contest
+Ironclad,IR-34,15,Dragon,Blue,-1000,Contest
+Ironclad,IR-34,18,Herald,Blue,-1000,Contest
+Ironclad,IR-34,28,Baron,Blue,-1000,Trade
+Ironclad,IR-35,14,Dragon,Red,0,Contest
+Ironclad,IR-35,17,Herald,Red,-1000,Trade
+Ironclad,IR-35,28,Baron,Red,-1000,Trade
+Ironclad,IR-36,12,Dragon,Blue,2500,Contest
+Ironclad,IR-36,17,Herald,Blue,1500,Yield
+Ironclad,IR-36,25,Baron,Blue,2500,Yield
+Ironclad,IR-37,14,Dragon,Blue,-3000,Contest
+Ironclad,IR-37,16,Herald,Blue,-4000,Yield
+Ironclad,IR-37,28,Baron,Blue,-4500,Yield
+Ironclad,IR-38,13,Dragon,Blue,-1500,Contest
+Ironclad,IR-38,18,Herald,Blue,-2500,Trade
+Ironclad,IR-38,27,Baron,Blue,-2500,Contest
+Ironclad,IR-39,12,Dragon,Red,2500,Contest
+Ironclad,IR-39,19,Herald,Red,2500,Contest
+Ironclad,IR-39,27,Baron,Red,3500,Contest
+Ironclad,IR-40,13,Dragon,Red,0,Contest
+Ironclad,IR-40,19,Herald,Red,0,Yield
+Ironclad,IR-40,27,Baron,Red,0,Contest
+Ironclad,IR-41,12,Dragon,Blue,-2500,Trade
+Ironclad,IR-41,17,Herald,Blue,-2500,Contest
+Ironclad,IR-41,28,Baron,Blue,-3500,Yield
+Ironclad,IR-42,13,Dragon,Red,2000,Contest
+Ironclad,IR-42,18,Herald,Red,2000,Contest
+Ironclad,IR-42,26,Baron,Red,3000,Contest
+Ironclad,IR-43,13,Dragon,Blue,2000,Contest
+Ironclad,IR-43,19,Herald,Blue,1000,Contest
+Ironclad,IR-43,25,Baron,Blue,2000,Trade
+Ironclad,IR-44,13,Dragon,Blue,0,Contest
+Ironclad,IR-44,16,Herald,Blue,-1000,Contest
+Ironclad,IR-44,27,Baron,Blue,-1000,Trade
+Ironclad,IR-45,13,Dragon,Red,-1000,Contest
+Ironclad,IR-45,17,Herald,Red,-2000,Contest
+Ironclad,IR-45,25,Baron,Red,-3000,Trade
+Ironclad,IR-46,12,Dragon,Red,1000,Contest
+Ironclad,IR-46,17,Herald,Red,1000,Contest
+Ironclad,IR-46,28,Baron,Red,1000,Contest
+Ironclad,IR-47,15,Dragon,Blue,1500,Contest
+Ironclad,IR-47,18,Herald,Blue,2500,Contest
+Ironclad,IR-47,26,Baron,Blue,3500,Contest
+Ironclad,IR-48,15,Dragon,Blue,4000,Contest
+Ironclad,IR-48,18,Herald,Blue,4000,Contest
+Ironclad,IR-48,28,Baron,Blue,4500,Trade
+Nova Five,NO-01,12,Dragon,Red,-2500,Contest
+Nova Five,NO-01,18,Herald,Red,-1500,Trade
+Nova Five,NO-01,28,Baron,Red,-500,Yield
+Nova Five,NO-02,15,Dragon,Blue,4000,Yield
+Nova Five,NO-02,18,Herald,Blue,3000,Trade
+Nova Five,NO-02,28,Baron,Blue,4000,Trade
+Nova Five,NO-03,13,Dragon,Red,500,Trade
+Nova Five,NO-03,16,Herald,Red,500,Contest
+Nova Five,NO-03,28,Baron,Red,-500,Trade
+Nova Five,NO-04,15,Dragon,Red,-1000,Trade
+Nova Five,NO-04,19,Herald,Red,-1000,Trade
+Nova Five,NO-04,27,Baron,Red,0,Contest
+Nova Five,NO-05,14,Dragon,Red,-2500,Contest
+Nova Five,NO-05,19,Herald,Red,-2500,Trade
+Nova Five,NO-05,25,Baron,Red,-2500,Yield
+Nova Five,NO-06,12,Dragon,Blue,-4000,Trade
+Nova Five,NO-06,18,Herald,Blue,-4000,Trade
+Nova Five,NO-06,26,Baron,Blue,-3000,Trade
+Nova Five,NO-07,15,Dragon,Red,-1000,Trade
+Nova Five,NO-07,16,Herald,Red,-2000,Yield
+Nova Five,NO-07,27,Baron,Red,-1000,Yield
+Nova Five,NO-08,13,Dragon,Red,-2000,Contest
+Nova Five,NO-08,17,Herald,Red,-2000,Trade
+Nova Five,NO-08,26,Baron,Red,-3000,Yield
+Nova Five,NO-09,15,Dragon,Red,1500,Yield
+Nova Five,NO-09,19,Herald,Red,1500,Yield
+Nova Five,NO-09,28,Baron,Red,500,Contest
+Nova Five,NO-10,13,Dragon,Red,-1500,Trade
+Nova Five,NO-10,16,Herald,Red,-2500,Yield
+Nova Five,NO-10,27,Baron,Red,-1500,Yield
+Nova Five,NO-11,13,Dragon,Red,-2500,Yield
+Nova Five,NO-11,16,Herald,Red,-1500,Trade
+Nova Five,NO-11,25,Baron,Red,-1500,Trade
+Nova Five,NO-12,14,Dragon,Red,1000,Contest
+Nova Five,NO-12,17,Herald,Red,1000,Trade
+Nova Five,NO-12,28,Baron,Red,0,Yield
+Nova Five,NO-13,12,Dragon,Red,3000,Contest
+Nova Five,NO-13,16,Herald,Red,3000,Yield
+Nova Five,NO-13,28,Baron,Red,3000,Contest
+Nova Five,NO-14,13,Dragon,Blue,-2500,Trade
+Nova Five,NO-14,17,Herald,Blue,-1500,Yield
+Nova Five,NO-14,26,Baron,Blue,-500,Contest
+Nova Five,NO-15,12,Dragon,Blue,2000,Trade
+Nova Five,NO-15,17,Herald,Blue,2000,Trade
+Nova Five,NO-15,27,Baron,Blue,2000,Yield
+Nova Five,NO-16,14,Dragon,Blue,-500,Trade
+Nova Five,NO-16,19,Herald,Blue,-1500,Trade
+Nova Five,NO-16,26,Baron,Blue,-500,Contest
+Nova Five,NO-17,15,Dragon,Blue,4000,Contest
+Nova Five,NO-17,17,Herald,Blue,4000,Contest
+Nova Five,NO-17,25,Baron,Blue,4000,Trade
+Nova Five,NO-18,13,Dragon,Red,3000,Contest
+Nova Five,NO-18,18,Herald,Red,3000,Contest
+Nova Five,NO-18,27,Baron,Red,3000,Contest
+Nova Five,NO-19,14,Dragon,Red,-2500,Trade
+Nova Five,NO-19,17,Herald,Red,-1500,Yield
+Nova Five,NO-19,27,Baron,Red,-500,Yield
+Nova Five,NO-20,12,Dragon,Red,-500,Trade
+Nova Five,NO-20,19,Herald,Red,500,Contest
+Nova Five,NO-20,25,Baron,Red,-500,Trade
+Nova Five,NO-21,14,Dragon,Red,500,Trade
+Nova Five,NO-21,17,Herald,Red,1500,Trade
+Nova Five,NO-21,26,Baron,Red,1500,Trade
+Nova Five,NO-22,15,Dragon,Blue,-1000,Trade
+Nova Five,NO-22,18,Herald,Blue,-2000,Trade
+Nova Five,NO-22,28,Baron,Blue,-2000,Contest
+Nova Five,NO-23,14,Dragon,Blue,-4000,Yield
+Nova Five,NO-23,19,Herald,Blue,-3000,Yield
+Nova Five,NO-23,25,Baron,Blue,-4000,Trade
+Nova Five,NO-24,14,Dragon,Red,-2000,Trade
+Nova Five,NO-24,17,Herald,Red,-2000,Trade
+Nova Five,NO-24,27,Baron,Red,-1000,Trade
+Nova Five,NO-25,14,Dragon,Red,2000,Contest
+Nova Five,NO-25,17,Herald,Red,3000,Trade
+Nova Five,NO-25,25,Baron,Red,3000,Trade
+Nova Five,NO-26,14,Dragon,Red,-2000,Trade
+Nova Five,NO-26,19,Herald,Red,-1000,Yield
+Nova Five,NO-26,25,Baron,Red,-1000,Trade
+Nova Five,NO-27,14,Dragon,Red,-500,Trade
+Nova Five,NO-27,18,Herald,Red,500,Yield
+Nova Five,NO-27,27,Baron,Red,-500,Trade
+Nova Five,NO-28,12,Dragon,Red,2000,Trade
+Nova Five,NO-28,18,Herald,Red,1000,Trade
+Nova Five,NO-28,25,Baron,Red,0,Trade
+Nova Five,NO-29,13,Dragon,Red,1500,Contest
+Nova Five,NO-29,18,Herald,Red,1500,Trade
+Nova Five,NO-29,26,Baron,Red,500,Contest
+Nova Five,NO-30,12,Dragon,Red,-2000,Yield
+Nova Five,NO-30,19,Herald,Red,-3000,Yield
+Nova Five,NO-30,27,Baron,Red,-3000,Trade
+Nova Five,NO-31,15,Dragon,Blue,2500,Contest
+Nova Five,NO-31,17,Herald,Blue,2500,Yield
+Nova Five,NO-31,26,Baron,Blue,3500,Contest
+Nova Five,NO-32,12,Dragon,Blue,1500,Yield
+Nova Five,NO-32,16,Herald,Blue,1500,Contest
+Nova Five,NO-32,28,Baron,Blue,1500,Trade
+Nova Five,NO-33,15,Dragon,Red,-1000,Trade
+Nova Five,NO-33,17,Herald,Red,0,Contest
+Nova Five,NO-33,25,Baron,Red,-1000,Trade
+Nova Five,NO-34,12,Dragon,Blue,-4000,Trade
+Nova Five,NO-34,17,Herald,Blue,-4000,Trade
+Nova Five,NO-34,26,Baron,Blue,-3000,Trade
+Nova Five,NO-35,14,Dragon,Blue,-2500,Yield
+Nova Five,NO-35,16,Herald,Blue,-2500,Trade
+Nova Five,NO-35,27,Baron,Blue,-3500,Trade
+Nova Five,NO-36,13,Dragon,Red,2000,Yield
+Nova Five,NO-36,18,Herald,Red,2000,Trade
+Nova Five,NO-36,27,Baron,Red,1000,Trade
+Nova Five,NO-37,14,Dragon,Red,-1000,Trade
+Nova Five,NO-37,17,Herald,Red,0,Trade
+Nova Five,NO-37,25,Baron,Red,0,Contest
+Nova Five,NO-38,14,Dragon,Red,-3000,Trade
+Nova Five,NO-38,17,Herald,Red,-4000,Yield
+Nova Five,NO-38,27,Baron,Red,-3000,Trade
+Nova Five,NO-39,14,Dragon,Red,-1000,Yield
+Nova Five,NO-39,17,Herald,Red,0,Trade
+Nova Five,NO-39,27,Baron,Red,1000,Contest
+Nova Five,NO-40,13,Dragon,Red,-2000,Yield
+Nova Five,NO-40,18,Herald,Red,-2000,Trade
+Nova Five,NO-40,25,Baron,Red,-3000,Trade
+Nova Five,NO-41,14,Dragon,Red,-1000,Trade
+Nova Five,NO-41,18,Herald,Red,-1000,Trade
+Nova Five,NO-41,27,Baron,Red,0,Trade
+Nova Five,NO-42,12,Dragon,Blue,1500,Contest
+Nova Five,NO-42,16,Herald,Blue,500,Contest
+Nova Five,NO-42,25,Baron,Blue,500,Trade
+Nova Five,NO-43,14,Dragon,Red,-3000,Trade
+Nova Five,NO-43,19,Herald,Red,-3000,Trade
+Nova Five,NO-43,26,Baron,Red,-4000,Trade
+Nova Five,NO-44,12,Dragon,Red,1500,Contest
+Nova Five,NO-44,17,Herald,Red,2500,Trade
+Nova Five,NO-44,28,Baron,Red,3500,Yield
+Nova Five,NO-45,15,Dragon,Red,-2000,Trade
+Nova Five,NO-45,16,Herald,Red,-2000,Trade
+Nova Five,NO-45,28,Baron,Red,-3000,Contest
+Nova Five,NO-46,12,Dragon,Red,-2500,Trade
+Nova Five,NO-46,17,Herald,Red,-3500,Trade
+Nova Five,NO-46,28,Baron,Red,-4500,Yield
+Nova Five,NO-47,13,Dragon,Red,4000,Contest
+Nova Five,NO-47,16,Herald,Red,3000,Yield
+Nova Five,NO-47,26,Baron,Red,3000,Trade
+Nova Five,NO-48,12,Dragon,Blue,-2000,Yield
+Nova Five,NO-48,16,Herald,Blue,-1000,Trade
+Nova Five,NO-48,25,Baron,Blue,0,Trade
+Ghost Harbor,GH-01,14,Dragon,Blue,-2000,Yield
+Ghost Harbor,GH-01,16,Herald,Blue,-3000,Trade
+Ghost Harbor,GH-01,26,Baron,Blue,-3000,Yield
+Ghost Harbor,GH-02,12,Dragon,Blue,-3000,Yield
+Ghost Harbor,GH-02,17,Herald,Blue,-4000,Yield
+Ghost Harbor,GH-02,27,Baron,Blue,-4000,Yield
+Ghost Harbor,GH-03,15,Dragon,Blue,2500,Contest
+Ghost Harbor,GH-03,19,Herald,Blue,1500,Yield
+Ghost Harbor,GH-03,26,Baron,Blue,1500,Yield
+Ghost Harbor,GH-04,14,Dragon,Red,1000,Contest
+Ghost Harbor,GH-04,17,Herald,Red,0,Trade
+Ghost Harbor,GH-04,26,Baron,Red,0,Contest
+Ghost Harbor,GH-05,12,Dragon,Blue,2500,Yield
+Ghost Harbor,GH-05,16,Herald,Blue,3500,Contest
+Ghost Harbor,GH-05,25,Baron,Blue,3500,Contest
+Ghost Harbor,GH-06,13,Dragon,Blue,-3000,Contest
+Ghost Harbor,GH-06,16,Herald,Blue,-3000,Yield
+Ghost Harbor,GH-06,27,Baron,Blue,-2000,Yield
+Ghost Harbor,GH-07,14,Dragon,Red,-4000,Yield
+Ghost Harbor,GH-07,16,Herald,Red,-4000,Yield
+Ghost Harbor,GH-07,27,Baron,Red,-4500,Yield
+Ghost Harbor,GH-08,13,Dragon,Red,-4000,Yield
+Ghost Harbor,GH-08,17,Herald,Red,-4500,Contest
+Ghost Harbor,GH-08,26,Baron,Red,-4500,Yield
+Ghost Harbor,GH-09,13,Dragon,Red,-1500,Yield
+Ghost Harbor,GH-09,16,Herald,Red,-1500,Yield
+Ghost Harbor,GH-09,25,Baron,Red,-2500,Contest
+Ghost Harbor,GH-10,15,Dragon,Red,0,Contest
+Ghost Harbor,GH-10,19,Herald,Red,0,Contest
+Ghost Harbor,GH-10,28,Baron,Red,-1000,Trade
+Ghost Harbor,GH-11,12,Dragon,Blue,1500,Yield
+Ghost Harbor,GH-11,17,Herald,Blue,1500,Yield
+Ghost Harbor,GH-11,26,Baron,Blue,2500,Yield
+Ghost Harbor,GH-12,14,Dragon,Blue,500,Yield
+Ghost Harbor,GH-12,16,Herald,Blue,-500,Trade
+Ghost Harbor,GH-12,27,Baron,Blue,500,Contest
+Ghost Harbor,GH-13,13,Dragon,Red,2000,Yield
+Ghost Harbor,GH-13,16,Herald,Red,3000,Contest
+Ghost Harbor,GH-13,28,Baron,Red,3000,Contest
+Ghost Harbor,GH-14,13,Dragon,Blue,-4000,Yield
+Ghost Harbor,GH-14,16,Herald,Blue,-3000,Yield
+Ghost Harbor,GH-14,28,Baron,Blue,-3000,Yield
+Ghost Harbor,GH-15,13,Dragon,Blue,1000,Contest
+Ghost Harbor,GH-15,16,Herald,Blue,0,Contest
+Ghost Harbor,GH-15,25,Baron,Blue,-1000,Trade
+Ghost Harbor,GH-16,13,Dragon,Red,2000,Contest
+Ghost Harbor,GH-16,18,Herald,Red,2000,Yield
+Ghost Harbor,GH-16,26,Baron,Red,3000,Trade
+Ghost Harbor,GH-17,14,Dragon,Blue,2000,Contest
+Ghost Harbor,GH-17,17,Herald,Blue,1000,Contest
+Ghost Harbor,GH-17,26,Baron,Blue,0,Contest
+Ghost Harbor,GH-18,15,Dragon,Blue,0,Trade
+Ghost Harbor,GH-18,18,Herald,Blue,-1000,Contest
+Ghost Harbor,GH-18,26,Baron,Blue,-2000,Contest
+Ghost Harbor,GH-19,14,Dragon,Red,-1500,Trade
+Ghost Harbor,GH-19,19,Herald,Red,-500,Yield
+Ghost Harbor,GH-19,27,Baron,Red,-1500,Yield
+Ghost Harbor,GH-20,12,Dragon,Red,-3000,Yield
+Ghost Harbor,GH-20,16,Herald,Red,-3000,Trade
+Ghost Harbor,GH-20,26,Baron,Red,-2000,Contest
+Ghost Harbor,GH-21,14,Dragon,Red,-1500,Contest
+Ghost Harbor,GH-21,19,Herald,Red,-500,Yield
+Ghost Harbor,GH-21,28,Baron,Red,-500,Contest
+Ghost Harbor,GH-22,14,Dragon,Red,-4000,Yield
+Ghost Harbor,GH-22,19,Herald,Red,-4500,Yield
+Ghost Harbor,GH-22,28,Baron,Red,-3500,Contest
+Ghost Harbor,GH-23,15,Dragon,Blue,-3000,Yield
+Ghost Harbor,GH-23,18,Herald,Blue,-2000,Contest
+Ghost Harbor,GH-23,27,Baron,Blue,-3000,Trade
+Ghost Harbor,GH-24,15,Dragon,Blue,2500,Contest
+Ghost Harbor,GH-24,18,Herald,Blue,3500,Contest
+Ghost Harbor,GH-24,28,Baron,Blue,4500,Contest
+Ghost Harbor,GH-25,14,Dragon,Red,-500,Trade
+Ghost Harbor,GH-25,18,Herald,Red,-500,Contest
+Ghost Harbor,GH-25,27,Baron,Red,-500,Trade
+Ghost Harbor,GH-26,12,Dragon,Red,-1500,Yield
+Ghost Harbor,GH-26,18,Herald,Red,-1500,Trade
+Ghost Harbor,GH-26,28,Baron,Red,-2500,Yield
+Ghost Harbor,GH-27,13,Dragon,Blue,-2500,Yield
+Ghost Harbor,GH-27,16,Herald,Blue,-3500,Yield
+Ghost Harbor,GH-27,27,Baron,Blue,-3500,Yield
+Ghost Harbor,GH-28,12,Dragon,Blue,-2500,Yield
+Ghost Harbor,GH-28,17,Herald,Blue,-3500,Contest
+Ghost Harbor,GH-28,26,Baron,Blue,-2500,Yield
+Ghost Harbor,GH-29,14,Dragon,Blue,-500,Contest
+Ghost Harbor,GH-29,17,Herald,Blue,-1500,Contest
+Ghost Harbor,GH-29,28,Baron,Blue,-500,Yield
+Ghost Harbor,GH-30,12,Dragon,Red,500,Yield
+Ghost Harbor,GH-30,16,Herald,Red,500,Contest
+Ghost Harbor,GH-30,28,Baron,Red,500,Contest
+Ghost Harbor,GH-31,14,Dragon,Blue,-500,Contest
+Ghost Harbor,GH-31,17,Herald,Blue,-500,Yield
+Ghost Harbor,GH-31,28,Baron,Blue,-500,Yield
+Ghost Harbor,GH-32,13,Dragon,Blue,-2500,Yield
+Ghost Harbor,GH-32,16,Herald,Blue,-1500,Contest
+Ghost Harbor,GH-32,27,Baron,Blue,-1500,Yield
+Ghost Harbor,GH-33,12,Dragon,Red,-1500,Yield
+Ghost Harbor,GH-33,19,Herald,Red,-1500,Trade
+Ghost Harbor,GH-33,27,Baron,Red,-500,Contest
+Ghost Harbor,GH-34,12,Dragon,Red,-2500,Trade
+Ghost Harbor,GH-34,16,Herald,Red,-1500,Contest
+Ghost Harbor,GH-34,25,Baron,Red,-500,Yield
+Ghost Harbor,GH-35,15,Dragon,Red,2000,Trade
+Ghost Harbor,GH-35,18,Herald,Red,3000,Contest
+Ghost Harbor,GH-35,26,Baron,Red,4000,Contest
+Ghost Harbor,GH-36,12,Dragon,Red,-2000,Contest
+Ghost Harbor,GH-36,16,Herald,Red,-1000,Contest
+Ghost Harbor,GH-36,27,Baron,Red,-1000,Contest
+Ghost Harbor,GH-37,15,Dragon,Red,1500,Yield
+Ghost Harbor,GH-37,17,Herald,Red,2500,Contest
+Ghost Harbor,GH-37,25,Baron,Red,2500,Contest
+Ghost Harbor,GH-38,14,Dragon,Blue,-1000,Contest
+Ghost Harbor,GH-38,16,Herald,Blue,-2000,Yield
+Ghost Harbor,GH-38,28,Baron,Blue,-2000,Yield
+Ghost Harbor,GH-39,13,Dragon,Blue,-1500,Contest
+Ghost Harbor,GH-39,19,Herald,Blue,-2500,Yield
+Ghost Harbor,GH-39,27,Baron,Blue,-1500,Yield
+Ghost Harbor,GH-40,13,Dragon,Red,500,Contest
+Ghost Harbor,GH-40,16,Herald,Red,1500,Trade
+Ghost Harbor,GH-40,28,Baron,Red,1500,Contest
+Ghost Harbor,GH-41,14,Dragon,Blue,-500,Contest
+Ghost Harbor,GH-41,16,Herald,Blue,-1500,Trade
+Ghost Harbor,GH-41,28,Baron,Blue,-2500,Yield
+Ghost Harbor,GH-42,15,Dragon,Red,-500,Trade
+Ghost Harbor,GH-42,19,Herald,Red,500,Trade
+Ghost Harbor,GH-42,25,Baron,Red,1500,Contest
+Ghost Harbor,GH-43,15,Dragon,Blue,2000,Trade
+Ghost Harbor,GH-43,18,Herald,Blue,3000,Contest
+Ghost Harbor,GH-43,25,Baron,Blue,3000,Contest
+Ghost Harbor,GH-44,12,Dragon,Blue,1000,Yield
+Ghost Harbor,GH-44,17,Herald,Blue,1000,Yield
+Ghost Harbor,GH-44,25,Baron,Blue,0,Contest
+Ghost Harbor,GH-45,13,Dragon,Blue,-1000,Contest
+Ghost Harbor,GH-45,18,Herald,Blue,0,Contest
+Ghost Harbor,GH-45,25,Baron,Blue,-1000,Yield
+Ghost Harbor,GH-46,13,Dragon,Red,-500,Trade
+Ghost Harbor,GH-46,16,Herald,Red,-500,Contest
+Ghost Harbor,GH-46,26,Baron,Red,500,Contest
+Ghost Harbor,GH-47,13,Dragon,Red,2000,Contest
+Ghost Harbor,GH-47,17,Herald,Red,3000,Contest
+Ghost Harbor,GH-47,28,Baron,Red,3000,Contest
+Ghost Harbor,GH-48,15,Dragon,Blue,3000,Contest
+Ghost Harbor,GH-48,18,Herald,Blue,4000,Contest
+Ghost Harbor,GH-48,27,Baron,Blue,3000,Contest
