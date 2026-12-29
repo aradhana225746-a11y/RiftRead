@@ -1,0 +1,15 @@
+✔ one game cannot masquerade as a dozen (1.746224ms)
+✔ abstain when the evidence is thin, remote or evenly split (8.680954ms)
+✔ match ties on boundary retain equal neighbors (1.534705ms)
+✔ exclude other teams and objectives (0.252702ms)
+✔ gold and side can change the call (0.332903ms)
+✔ CSV rejects invalid or repeated observations (2.889669ms)
+✔ every gold scenario sums to 100 after rounding (6.760597ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 93.239396

@@ -90,7 +90,8 @@ function predict(rows, q) {
   const order = [0, 1, 2].sort((a, b) => scores[b] - scores[a]);
   const percentages = scores.map(Math.floor);
   const fractions = [0, 1, 2].sort((a, b) => (scores[b] % 1) - (scores[a] % 1));
-  for (let j = 0; j < 100 - percentages.reduce((a, b) => a + b); j++)
+  const remaining = 100 - percentages.reduce((a, b) => a + b);
+  for (let j = 0; j < remaining; j++)
     percentages[fractions[j]]++;
   const leader =
     support < 4 ? -2 : scores[order[0]] - scores[order[1]] < 8 ? -1 : order[0];
