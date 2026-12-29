@@ -1,0 +1,21 @@
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Initializing project…Loaded the 'RiftRead' profile from the file '/workspace/RiftRead/.idea/inspectionProfiles/RiftRead.xml'
+Inspecting with the 'RiftRead' profile
+Analyzing code in …/assets/ridge.svg
+Analyzing code in …/tests/engine.test.js
+Analyzing code in …/.gitignore
+Analyzing code in …/assets/OFL.txt
+Analyzing code in …/evidence/rounding-after.txt
+Analyzing code in …/tests/browser.py
+Analyzing code in …/template.html
+Analyzing code in …/index.html
+Analyzing code in …/engine.js
+Analyzing code in …/evidence/rounding-before.txt
+Analyzing code in …/sample.csv
+Analyzing code in …/LICENSE
+Analyzing code in …/style.css
+Analyzing code in …/app.js
+Analyzing code in …/build.py
+Analyzing code in …/evidence/rounding.patch
+Analyzing code in …/artwork.py
+Done.

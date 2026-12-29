@@ -1,0 +1,26 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/browser.py</file>
+  <line>24</line>
+  <module>RiftRead</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/browser.py" />
+  <problem_class id="PyTypeCheckerInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Incorrect type</problem_class>
+  <description>Expected type '(Any, Any, ThreadingHTTPServer) -&gt; BaseRequestHandler' (matched generic type '(Any, Any, Self) -&gt; BaseRequestHandler'), got 'Type[PageHandler]' instead</description>
+  <highlighted_element>PageHandler</highlighted_element>
+  <language>Python</language>
+  <offset>47</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/artwork.py</file>
+  <line>24</line>
+  <module>RiftRead</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/artwork.py" />
+  <problem_class id="PyTypeCheckerInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Incorrect type</problem_class>
+  <description>Expected type 'int' (matched generic type 'SupportsRichComparisonT ≤: SupportsDunderLT | SupportsDunderGT'), got 'float' instead</description>
+  <highlighted_element>1-abs(x-720)/135</highlighted_element>
+  <language>Python</language>
+  <offset>44</offset>
+  <length>16</length>
+</problem>
+</problems>
