@@ -24,7 +24,7 @@ function icon(name) {
 document
   .querySelectorAll("[data-icon]")
   .forEach((x) => (x.outerHTML = icon(x.dataset.icon)));
-const colors = ["var(--lime)", "var(--blue)", "var(--orange)"];
+const colors = ["#eee", "#eee", "#eee"];
 let rows = parseCSV(demo),
   dataset = "Simulated data",
   q = {
@@ -55,13 +55,13 @@ const gold = (n) =>
   n === 0 ? "Even" : (n > 0 ? "+" : "−") + Math.abs(n).toLocaleString("en-US");
 const summary = (x) =>
   x.team +
-  " · " +
+  "   /   " +
   x.side +
-  " side · " +
+  " side   /   " +
   x.objective +
-  " · " +
+  "   /   " +
   x.minute +
-  " min · " +
+  " min   /   " +
   gold(x.gold) +
   " gold";
 const pool = () => rows.filter((r) => r.team === q.team);
@@ -290,21 +290,10 @@ function render() {
   $("bars").innerHTML = actions
     .map((a, i) => {
       const value = p.support >= 4 ? p.percentages[i] : 0;
-      return (
-        '<div class="bar"><label><span style="color:' +
-        colors[i] +
-        '">' +
-        icon(a) +
-        "</span>" +
-        a +
-        '</label><div class="track"><div style="width:' +
-        value +
-        "%;background:" +
-        colors[i] +
-        '"></div></div><strong>' +
+      const emphasis = p.leader === i ? "accent" : "";
+      return '<div class="bar ' + emphasis + '"><strong>' +
         (p.support >= 4 ? value + "%" : "—") +
-        "</strong></div>"
-      );
+        '</strong><span>' + a + '</span></div>';
     })
     .join("");
   $("support").innerHTML =
@@ -314,18 +303,18 @@ function render() {
     p.total +
     "</b> " +
     q.objective +
-    " matches in range · " +
+    " matches in range   /   " +
     (p.support < 4 ? "Too few examples" : "Weighted AI estimate");
   $("examples").innerHTML = table(p.near, true);
   $("save").disabled = p.support < 4;
   if (!validation) validation = evaluate(pool());
   const t = validation;
   $("benchmark").textContent = t.calls
-    ? "Holdout test · " +
+    ? "Holdout test   /   " +
       t.calls +
       " calls in " +
       t.n +
-      " setups · " +
+      " setups   /   " +
       t.hits +
       " correct vs " +
       t.base +
@@ -392,7 +381,7 @@ function library() {
   page = Math.min(page, Math.max(0, Math.ceil(data.length / 12) - 1));
   $("history").innerHTML = table(data.slice(12 * page, 12 * page + 12), false);
   $("results").innerText =
-    data.length + " observations · Gold shown from the opponent’s perspective";
+    data.length + " observations   /   Gold shown from the opponent’s perspective";
   $("prev").disabled = page === 0;
   $("more").disabled = 12 * (page + 1) >= data.length;
   $("page").innerText =
@@ -443,7 +432,7 @@ function snapshot() {
     scores:
       p.support < 4
         ? "Insufficient evidence"
-        : actions.map((x, i) => x + " " + p.percentages[i] + "%").join(" · "),
+        : actions.map((x, i) => x + " " + p.percentages[i] + "%").join("   /   "),
     evidence: p.near.map(
       (r) =>
         r.match +
@@ -463,7 +452,7 @@ function snapshot() {
 function brief(p) {
   return [
     "## " + p.label,
-    p.dataset + " · " + p.scores,
+    p.dataset + "   /   " + p.scores,
     p.title,
     p.plan,
     "Practice drill — " + p.drill,
@@ -505,7 +494,7 @@ function book() {
             i +
             '">Remove</button></div><p>' +
             esc(p.dataset) +
-            " · " +
+            "   /   " +
             esc(p.scores) +
             "</p><h3>" +
             esc(p.title) +
