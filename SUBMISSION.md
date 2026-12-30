@@ -19,3 +19,19 @@ Start with Ironclad on Blue at minute 14 and Dragon. Change even gold to −3,00
 - Upload RiftRead-demo.mp4 to public YouTube. The captioned walkthrough is 58 seconds. Verify playback signed out.
 - Enter the repository, live demo and YouTube links on Devpost. Select only Category 2. For Best AI-Powered Workflow Story, include a direct public link to AI_SHOWCASE.md.
 - Review all claims and submit. Save the confirmation.
+
+## Links and evidence
+
+- [Live app on GitHub Pages](https://aradhana225746-a11y.github.io/RiftRead/)
+- [RiftRead source repository](https://github.com/aradhana225746-a11y/RiftRead)
+- [Real-match engineering check](validation/README.md)
+- [Captioned video for YouTube upload](RiftRead-demo.mp4)
+
+**YouTube title**  
+RiftRead | League of Legends Macro Scouting | Cloud9 × JetBrains
+
+**YouTube description**  
+RiftRead helps League of Legends coaches turn opponent tendencies into a plan for the next scrim. Explore the evidence behind a Dragon call, change the gold lead, and save a play with role assignments. The walkthrough uses fictional response labels. A separate engineering check uses real professional match records to test the engine on first-Dragon outcomes, which do not establish whether a team contested or traded.
+
+Live demo: https://aradhana225746-a11y.github.io/RiftRead/
+Source: https://github.com/aradhana225746-a11y/RiftRead
