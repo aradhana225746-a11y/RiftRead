@@ -4,4 +4,3 @@ __pycache__/
 *.pyc
 !.idea/modules.xml
 !.idea/RiftRead.iml
-RiftRead-demo.mp4

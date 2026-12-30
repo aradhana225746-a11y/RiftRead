@@ -48,6 +48,7 @@ def smoke():
         page.click('nav [data-page=library]')
         page.fill('#search', 'IR-09')
         assert page.locator('#history tbody tr').count() == 3
+        assert page.locator("#history button").all_text_contents() == ["Explore"] * 3
         page.click('#history button')
         page.select_option('#team', 'Nova Five')
         page.click('#objectives button:nth-child(2)')

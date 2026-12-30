@@ -251,7 +251,7 @@ function table(data, details) {
             ? r.d.toFixed(2)
             : '<button class="accent" data-index="' +
               rows.indexOf(r) +
-              '">Explore ↗</button>') +
+              '">Explore</button>') +
           "</td></tr>",
       )
       .join("") +
