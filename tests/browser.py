@@ -75,6 +75,7 @@ def smoke():
             page.set_viewport_size({'width': width, 'height': 920})
             assert page.evaluate('document.body.scrollWidth <= innerWidth'), width
             if width == 390:
+                page.wait_for_selector("#toast", state="hidden")
                 page.screenshot(path=str(ROOT / 'evidence' / 'mobile.png'), full_page=True)
         assert not errors, errors
         print(

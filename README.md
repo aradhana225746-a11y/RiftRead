@@ -67,6 +67,6 @@ CHROMIUM=/usr/bin/chromium python tests/browser.py
 CHROMIUM=/usr/bin/chromium python tests/demo.py
 ```
 
-Set CHROMIUM to your executable path. Demo capture also needs FFmpeg. Edit template.html, style.css, engine.js and app.js, then rebuild. artwork.py generates the landscape SVG. [Verification log](evidence/verification.txt).
+Set CHROMIUM to your executable path. Demo capture also needs FFmpeg. Edit template.html, style.css, engine.js and app.js, then rebuild. artwork.py preserves the original landscape SVG for the inspection case study. The current design embeds assets/dragon.png, created with OpenAI image generation. [Verification log](evidence/verification.txt).
 
 Code and original artwork under [MIT](LICENSE). Barlow Condensed under [SIL OFL](assets/OFL.txt). Independent project. Riot Games does not endorse RiftRead. League of Legends is a trademark of Riot Games, Inc.

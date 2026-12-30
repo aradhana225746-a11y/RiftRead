@@ -1,10 +1,10 @@
-✔ one game cannot masquerade as a dozen (1.817134ms)
-✔ abstain when the evidence is thin, remote or evenly split (21.535469ms)
-✔ match ties on boundary retain equal neighbors (1.642529ms)
-✔ exclude other teams and objectives (0.227814ms)
-✔ gold and side can change the call (0.462078ms)
-✔ CSV rejects invalid or repeated observations (2.473023ms)
-✔ every gold scenario sums to 100 after rounding (7.228111ms)
+✔ one game cannot masquerade as a dozen (1.210998ms)
+✔ abstain when the evidence is thin, remote or evenly split (7.943999ms)
+✔ match ties on boundary retain equal neighbors (1.077856ms)
+✔ exclude other teams and objectives (0.261034ms)
+✔ gold and side can change the call (0.217589ms)
+✔ CSV rejects invalid or repeated observations (2.297147ms)
+✔ every gold scenario sums to 100 after rounding (5.18756ms)
 ℹ tests 7
 ℹ suites 0
 ℹ pass 7
@@ -12,7 +12,7 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 142.104246
-127.0.0.1 - - [30/Dec/2026 10:55:20] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [30/Dec/2026 10:55:21] "GET / HTTP/1.1" 200 -
+ℹ duration_ms 85.342204
+127.0.0.1 - - [30/Dec/2026 11:03:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 11:03:07] "GET / HTTP/1.1" 200 -
 PASS: desktop, mobile, model, playbook persistence, downloads, library, filters, invalid CSV, small sample

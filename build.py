@@ -43,9 +43,11 @@ def build():
     data = generate()
     (ROOT / 'sample.csv').write_text(data, encoding='utf-8')
     page = (ROOT / 'template.html').read_text(encoding='utf-8')
-    for token, name in [('STYLE', 'style.css'), ('SCENE', 'assets/ridge.svg'),
+    for token, name in [('STYLE', 'style.css'), 
                         ('ENGINE', 'engine.js'), ('APP', 'app.js')]:
         page = page.replace('@@' + token, (ROOT / name).read_text(encoding='utf-8'))
+    dragon = base64.b64encode((ROOT / 'assets/dragon.png').read_bytes()).decode()
+    page = page.replace('@@SCENE', dragon)
     font = base64.b64encode((ROOT / 'assets/display.ttf').read_bytes()).decode()
     page = page.replace('@@FONT', font).replace('@@DATA', data.strip())
     license_text = (ROOT / 'assets/OFL.txt').read_text(encoding='utf-8')

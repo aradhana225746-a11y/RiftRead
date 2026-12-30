@@ -40,3 +40,7 @@ To repeat the inspection from the project root with PyCharm installed, choose a 
 ## What was verified
 
 [Seven engine tests and Chromium checks](evidence/verification.txt) cover the voting logic, thin evidence, imports, library filtering, saved notes and exports. The [demo script](tests/demo.py) captures the running interface. The next meaningful test needs permissioned scrim data and a coach who labels outcomes before seeing the predictions. Until then, the demo demonstrates the workflow and its limits.
+
+## Visual redesign
+
+The creator asked for a minimal, neon, grainy cyberpunk interface. Codex directed OpenAI image generation to leave the left side of a panoramic dragon portrait dark for live scenario text. The build embeds the image locally. CSS adds print grain and segmented response bars. Reviewing the 390-pixel capture revealed that the wide table pushed response labels off screen. The mobile version now groups each game's fields under its match ID. The earlier SVG generator remains here to reproduce the PyCharm work.

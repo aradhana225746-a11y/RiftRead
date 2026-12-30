@@ -16,7 +16,7 @@ def record():
         page.add_style_tag(content='''
           #caption {position:fixed;bottom:0;left:0;width:100%;padding:19px 0;
           color:white;background:#070a0b;text-align:center;font:600 20px Arial;
-          z-index:99999;border-top:2px solid #c2fa56;pointer-events:none}
+          z-index:99999;border-top:2px solid #daff00;pointer-events:none}
           body {padding-bottom:85px}
         ''')
         encoder = subprocess.Popen([
@@ -56,11 +56,11 @@ def record():
         page.locator("#minute").blur()
         assert "77%" in page.inner_text("#bars")
         caption('We imported fictional scouting notes. Real teams can use the same seven CSV columns.', 5)
-        pan(320)
+        pan(380)
         caption('With even gold, the nearest matches give Contest a 77% weighted share.', 5)
         page.click('#sweep button:first-child')
         caption('Put Ironclad 3,000 gold behind. The same call now looks much less certain.', 5)
-        pan(795)
+        pan(885)
         caption('Check the match IDs and gold gaps. Lower distance means a closer comparison.', 5)
         caption('The baseline wins here, 59 to 57. Review the footage before locking in a call.', 5)
         pan(270)

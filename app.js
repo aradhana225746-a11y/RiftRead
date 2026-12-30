@@ -264,7 +264,9 @@ function render() {
   $("gold").value = q.gold;
   $("minute").value = q.minute;
   $("delta").innerText = gold(q.gold);
-  $("headline").textContent = q.team + " / " + q.objective;
+  const objective = document.createElement("span");
+  objective.textContent = q.objective;
+  $("headline").replaceChildren(q.team + " ", objective);
   $("subtitle").innerHTML =
     new Set(pool().map((r) => r.match)).size +
     " matches<span>/</span>" +
