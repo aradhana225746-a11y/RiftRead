@@ -71,13 +71,14 @@ def smoke():
         with page.expect_download() as download:
             page.click('#export')
         assert 'Simulated data' in download.value.path().read_text()
-        for width in [320,390,768,1024,1280]:
-            page.set_viewport_size({'width':width,'height':920})
-            assert page.evaluate('document.body.scrollWidth <= innerWidth'),width
-            if width==390:
-                page.screenshot(path=str(ROOT/'evidence'/'mobile.png'),full_page=True)
+        for width in [320, 390, 768, 1024, 1280]:
+            page.set_viewport_size({'width': width, 'height': 920})
+            assert page.evaluate('document.body.scrollWidth <= innerWidth'), width
+            if width == 390:
+                page.screenshot(path=str(ROOT / 'evidence' / 'mobile.png'), full_page=True)
         assert not errors, errors
-        print('PASS: desktop, mobile, model, playbook persistence, downloads, library, filters, invalid CSV, small sample')
+        print(
+            'PASS: desktop, mobile, model, playbook persistence, downloads, library, filters, invalid CSV, small sample')
         browser.close()
         server.shutdown()
 

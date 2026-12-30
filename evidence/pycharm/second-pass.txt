@@ -1,0 +1,7 @@
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Initializing project…Loaded the 'RiftRead' profile from the file '/workspace/RiftRead/.idea/inspectionProfiles/RiftRead.xml'
+Inspecting with the 'RiftRead' profile
+Analyzing code in …/index.html
+Analyzing code in …/artwork.py
+Analyzing code in …/assets/ridge.svg
+Done.

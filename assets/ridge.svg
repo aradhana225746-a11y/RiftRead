@@ -1,9 +1,9 @@
 <svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
 <linearGradient id="sky" x2="0.25" y2="1">
-<stop stop-color="#182723"/><stop offset=".64" stop-color="#586f45"/><stop offset="1" stop-color="#bed666"/></linearGradient>
-<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#edff88"/><stop offset="1" stop-color="#caff39"/></linearGradient>
-<linearGradient id="fade"><stop stop-color="#121817"/><stop offset=".24" stop-color="#121817" stop-opacity=".94"/><stop offset=".63" stop-color="#121817" stop-opacity="0"/></linearGradient>
+<stop offset="0" stop-color="#182723"/><stop offset=".64" stop-color="#586f45"/><stop offset="1" stop-color="#bed666"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop offset="0" stop-color="#edff88"/><stop offset="1" stop-color="#caff39"/></linearGradient>
+<linearGradient id="fade"><stop offset="0" stop-color="#121817"/><stop offset=".24" stop-color="#121817" stop-opacity=".94"/><stop offset=".63" stop-color="#121817" stop-opacity="0"/></linearGradient>
 </defs>
 <path fill="url(#sky)" d="M0 0H1000V250H0z"/>
 <circle cx="735" cy="128" r="103" fill="url(#sun)"/>

@@ -42,7 +42,7 @@ def record():
         def pan(y):
             start = page.evaluate('scrollY')
             for n in range(1, 7):
-                page.evaluate('y=>scrollTo(0,y)', start+(y-start)*n/6)
+                page.evaluate('y=>scrollTo(0,y)', start + (y - start) * n / 6)
                 frame(1)
 
         caption('RiftRead   /   Will Ironclad fight for Dragon at minute 14?')
@@ -51,6 +51,10 @@ def record():
         page.set_input_files('#csv', str(ROOT / 'sample.csv'))
         page.wait_for_selector('#modal', state='hidden')
         page.wait_for_timeout(3000)
+        page.click("#sides button:first-child")
+        page.fill("#minute", "14")
+        page.locator("#minute").blur()
+        assert "77%" in page.inner_text("#bars")
         caption('We imported fictional scouting notes. Real teams can use the same seven CSV columns.', 5)
         pan(320)
         caption('With even gold, the nearest matches give Contest a 77% weighted share.', 5)
@@ -66,7 +70,8 @@ def record():
         caption('Save the setup and its evidence for the next practice block.')
         pan(0)
         page.click('nav [data-page=book]')
-        page.fill('textarea', '13:00 | Support calls river vision. Jungle holds the exit. Review the flank after the scrim.')
+        page.fill('textarea',
+                  '13:00 | Support calls river vision. Jungle holds the exit. Review the flank after the scrim.')
         caption('Add role assignments, then export the playbook for the team.', 5)
         with page.expect_download():
             page.click('#notes')
@@ -77,6 +82,7 @@ def record():
         page.click('#objectives button:last-child')
         page.select_option('#team', 'Nova Five')
         caption('New opponent, new objective. The model recomputes locally, with no API key.', 5)
+        caption("Built with Codex. PyCharm inspected the Python build tools and SVG artwork.", 4)
         encoder.stdin.close()
         assert encoder.wait() == 0
         browser.close()

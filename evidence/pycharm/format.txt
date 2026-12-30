@@ -1,0 +1,7 @@
+PyCharm 2024.3.5, build PC-243.26053.29 Formatter
+Formatting /workspace/RiftRead/build.py...OK
+Formatting /workspace/RiftRead/artwork.py...OK
+Formatting /workspace/RiftRead/tests/browser.py...OK
+Formatting /workspace/RiftRead/tests/demo.py...OK
+4 file(s) scanned.
+4 file(s) formatted.

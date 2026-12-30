@@ -1,0 +1,49 @@
+diff --git a/artwork.py b/artwork.py
+index ffd66be..67a1527 100644
+--- a/artwork.py
++++ b/artwork.py
+@@ -6,9 +6,9 @@ rng = random.Random(204)
+ out = ['''<svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <defs>
+ <linearGradient id="sky" x2="0.25" y2="1">
+-<stop stop-color="#182723"/><stop offset=".64" stop-color="#586f45"/><stop offset="1" stop-color="#bed666"/></linearGradient>
+-<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#edff88"/><stop offset="1" stop-color="#caff39"/></linearGradient>
+-<linearGradient id="fade"><stop stop-color="#121817"/><stop offset=".24" stop-color="#121817" stop-opacity=".94"/><stop offset=".63" stop-color="#121817" stop-opacity="0"/></linearGradient>
++<stop offset="0" stop-color="#182723"/><stop offset=".64" stop-color="#586f45"/><stop offset="1" stop-color="#bed666"/></linearGradient>
++<linearGradient id="sun" x2="0" y2="1"><stop offset="0" stop-color="#edff88"/><stop offset="1" stop-color="#caff39"/></linearGradient>
++<linearGradient id="fade"><stop offset="0" stop-color="#121817"/><stop offset=".24" stop-color="#121817" stop-opacity=".94"/><stop offset=".63" stop-color="#121817" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H1000V250H0z"/>
+ <circle cx="735" cy="128" r="103" fill="url(#sun)"/>
+@@ -16,18 +16,19 @@ out = ['''<svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMid slice" xmlns
+ for i in range(42):
+     x, y = rng.randint(200, 1060), rng.randrange(15, 205)
+     out.append(f'<path d="M{x} {y}l-135 5 91 -6 22 -5 83 3Z" fill="#dff5a1" opacity=".11"/>')
+-for level,color in enumerate(['#66794b','#435c42','#304a39','#1e342e','#101e1c']):
+-    y = 155+level*20
+-    edges=[]
+-    for x in range(0,1021,10):
+-        y = max(80+level*19,min(190+level*14,y+rng.randrange(-17,17)))
+-        height=int(y+(210+level*13-y)*max(0,1-abs(x-720)/135))
+-        edges.append((x,height))
+-    out.append(f'<path fill="{color}" d="M0 260' + ''.join(f'L{x} {h}' for x,h in edges)+'V260Z"/>')
+-    if level>=2:
+-        for x,h in edges:
+-            k=rng.randint(6,17)*level/3
+-            out.append(f'<path fill="{color}" transform="translate({x} {h+5}) scale({k/20:.2f})" d="M0 -30L-4 -17L-2 -18L-7 -10L-4 -11L-10 2H10L4 -11L7 -10L2 -18L4 -17Z"/>')
++for level, color in enumerate(['#66794b', '#435c42', '#304a39', '#1e342e', '#101e1c']):
++    y = 155 + level * 20
++    edges = []
++    for x in range(0, 1021, 10):
++        y = max(80 + level * 19, min(190 + level * 14, y + rng.randrange(-17, 17)))
++        height = int(y + (210 + level * 13 - y) * max(0.0, 1 - abs(x - 720) / 135))
++        edges.append((x, height))
++    out.append(f'<path fill="{color}" d="M0 260' + ''.join(f'L{x} {h}' for x, h in edges) + 'V260Z"/>')
++    if level >= 2:
++        for x, h in edges:
++            k = rng.randint(6, 17) * level / 3
++            out.append(
++                f'<path fill="{color}" transform="translate({x} {h + 5}) scale({k / 20:.2f})" d="M0 -30L-4 -17L-2 -18L-7 -10L-4 -11L-10 2H10L4 -11L7 -10L2 -18L4 -17Z"/>')
+ out.append('''<g fill="#101c1c" transform="translate(745 115) rotate(-9)">
+ <!-- Tail, shoulders and horned head -->
+ <path d="M-26 0Q-14 -12 17 -5C52 1 45 35 97 30Q135 25 148 0Q144 30 104 37C49 47 43 13 15 15L-6 17Q-23 21 -35 7L-55 4L-63 12L-81 13L-85 7L-70 2L-68 -3L-49 -7L-25 -24L-36 -10L-10 -25L-21 -9Z"/>

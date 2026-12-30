@@ -48,6 +48,8 @@ def build():
         page = page.replace('@@' + token, (ROOT / name).read_text(encoding='utf-8'))
     font = base64.b64encode((ROOT / 'assets/display.ttf').read_bytes()).decode()
     page = page.replace('@@FONT', font).replace('@@DATA', data.strip())
+    license_text = (ROOT / 'assets/OFL.txt').read_text(encoding='utf-8')
+    page = page.replace('</body>', '<script type="text/plain" id="font-license">' + license_text + '</script></body>')
     if '@@' in page:
         raise ValueError('Unresolved build token')
     (ROOT / 'index.html').write_text(page, encoding='utf-8')
